@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "object-tracking-platform"
+version = "1.0.0"
+description = "Multi-object tracking platform: association, zones, trajectories, analytics and reporting (stdlib only)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ammar Abdel Fattah (عمار عبد الفتاح)" }]
+dependencies = []
+
+[project.scripts]
+object-tracking = "object_tracking.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
