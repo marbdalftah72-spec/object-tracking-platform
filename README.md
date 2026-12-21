@@ -125,3 +125,14 @@ Ammar Abdel Fattah (عمار عبد الفتاح) — AI Engineer
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+
+---
+
+## 🖼️ Project Snapshot
+
+![Object Tracking Platform cover](https://capsule-render.vercel.app/api?type=waving&color=0:11998e,100:38ef7d&height=160&section=header&text=Object%20Tracking%20Platform&fontSize=38&fontColor=ffffff&animation=fadeIn)
+
+![Object Tracking Platform repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=object-tracking-platform&theme=tokyonight&hide_border=true)
+
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
