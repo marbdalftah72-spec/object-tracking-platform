@@ -38,7 +38,7 @@ heatmaps, and reports.
 ## Quick start
 
 ```bash
-cd project46-object-tracking-platform
+cd object-tracking-platform
 PYTHONPATH=src python3 -m object_tracking demo --frames 60
 PYTHONPATH=src python3 -m object_tracking demo --frames 60 --format markdown
 PYTHONPATH=src python3 -m object_tracking version
